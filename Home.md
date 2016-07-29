@@ -1,3 +1,5 @@
 #Welcome to the RedBot wiki!
 
-##List of Commands can be found [HERE](https://github.com/AlexMassenzio/RedBot/wiki/List-of-Commands)
+##Table of Contents
+* [List of Commands](https://github.com/AlexMassenzio/RedBot/wiki/List-of-Commands)
+* [How to Contribute](https://github.com/AlexMassenzio/RedBot/wiki/How-to-Contribute)
