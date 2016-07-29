@@ -11,9 +11,15 @@
 
 -------
 
-##Now, with that out of the way, lets get to business!**
+##Now, with that out of the way, lets get to business!
 
-**1)** Make sure you have Visual Studio 2015 installed to your computer.
+###1) Getting Set Up With Git/Github
+After you [fork](https://guides.github.com/activities/forking/) RedBot, you will want to clone the dev branch to your local machine. If you are making small changes/bug fixes, stay on the dev branch. If you want to work on a new feature (minigames, groups of commands, etc), you will want to make a new branch and work from there. To do this, type the following into git:
 
-**2)** Head on over to the repo and clone the [dev branch](https://github.com/AlexMassenzio/RedBot/tree/dev) to your local copy.
+    $ git checkout -b feature-name dev
 
+Once you are done with the feature, create a pull request for that branch!
+
+###2) Contributing Code
+
+Will be added soon!
