@@ -23,6 +23,17 @@ For most of the commands you make, you should only need to change [RedBot/RedBot
 
     private void InitializeCommands(CommandService cmd)
 
-This is where you add new commands to. The format for adding commands can be found in Discord.Net's [commands documentation](http://rtd.discord.foxbot.me/en/legacy/features/commands.html). I've already added a couple of commands to get you familiarized with the layout. If you want to make a text-game or something that will require a lot of code, I'd recommend making your own class, and send in *cmd* to the class to make sure you can create commands there. Once you finish your command, I'd recommend messaging me to add it to RedBot's [List of Commands](https://github.com/AlexMassenzio/RedBot/wiki/List-of-Commands).
+This is where you add new commands to. The format for adding commands can be found in Discord.Net's [commands documentation](http://rtd.discord.foxbot.me/en/legacy/features/commands.html). You can find more in-depth examples there, but for now let's go trough a simple example:
+
+    cmd.CreateCommand("ping") //create the ~ping command. note the lack of semicolon
+		.Description("Replies with \"pong!\".") //adds a description. can be accessed with ~help ping
+		.Do(async e => //runs the code for the given command
+		{
+			await e.Channel.SendMessage("pong!"); //look below for an explanation.
+		});
+
+The **e** variable contains all the info about the player, the channel they are in, and other useful info. If you don't understand what asynchronous programming is, then just know that **await** should be put before *e.Channel.SendMessage*.
+
+If you want to make a text-game or something that will require a lot of code, I'd recommend making your own class, and send in *cmd* to the class to make sure you can create commands there. Once you finish your command, I'd recommend messaging me to add it to RedBot's [List of Commands](https://github.com/AlexMassenzio/RedBot/wiki/List-of-Commands)!
 
 **Here is the [documentation](http://rtd.discord.foxbot.me/en/legacy/) for Discord.Net. Also, here is a [list of commands](https://github.com/Kwoth/NadekoBot/blob/master/commandlist.md) the popular *NadekoBot* uses if you need inspiration!**
