@@ -6,7 +6,8 @@
 * Knowledge of how to use Git.
 
 ###It would also be helpful to know these as well, but it is not necessary:
-* A basic understanding of SQL
+* A basic understanding of REST
+* Understanding how to edit config files in Visual Studio.
 * Asynchronous programming in C#
 
 -------
