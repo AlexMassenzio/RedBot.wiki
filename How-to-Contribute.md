@@ -20,11 +20,11 @@ After you [fork](https://guides.github.com/activities/forking/) RedBot, you will
 ###2) Contributing Code
 This bot runs off of [Discord.Net](https://github.com/RogueException/Discord.Net), an unofficial .Net wrapper for the Discord API. The wrapper might seem a little daunting at first, but I got most of the stuff you shouldn't have to worry about out of the way already.
 
-For most of the commands you make, you should only need to change [RedBot/RedBot/RedBotClient.cs](https://github.com/AlexMassenzio/RedBot/blob/dev/RedBot/RedBotClient.cs). Within the file, you should see a function named:
+Your starting point should be at [RedBot/RedBot/RedBotClient.cs](https://github.com/AlexMassenzio/RedBot/blob/dev/RedBot/RedBotClient.cs). Within the file, you should see a function named:
 
     private void InitializeCommands(CommandService cmd)
 
-This is where you add new commands to. The format for adding commands can be found in Discord.Net's [commands documentation](http://rtd.discord.foxbot.me/en/legacy/features/commands.html). You can find more in-depth examples there, but for now let's go trough a simple example:
+Within this function, you will see that all commands are put into categories such as *UtilityCommands* or *ChallongeCommands*. Pick which category best fits the feature you want to add, and add the command to the corresponding file. The format for adding commands can be found in Discord.Net's [commands documentation](http://rtd.discord.foxbot.me/en/legacy/features/commands.html). You can find more in-depth examples there, but for now let's go trough a simple example:
 
     cmd.CreateCommand("ping") //create the ~ping command. note the lack of semicolon
 		.Description("Replies with \"pong!\".") //adds a description. can be accessed with ~help ping
