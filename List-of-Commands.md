@@ -7,3 +7,4 @@ Command and aliases |  Description |  Usage
 '~door' | Notifies the eboard that there is someone locked out of Babbio.
 '~roll' | RNG yo | '~roll' (1 to 100), '~roll 1000', '~roll 2d20'
 '~signup' | Adds the user to the current C2GS tournament.
+'~choose' | Chooses a random item from a list sent in.
